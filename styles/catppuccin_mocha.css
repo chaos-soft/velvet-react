@@ -45,12 +45,17 @@ html[data-theme='catppuccin-mocha'] .footer {
   border-top: 5px solid var(--surface2);
 }
 
+html[data-theme='catppuccin-mocha'] .footer > div {
+  padding-bottom: calc(var(--spacing) * 10);
+  padding-top: calc(var(--spacing) * 10);
+}
+
 html[data-theme='catppuccin-mocha'] .header {
   border-bottom: 5px solid var(--surface2);
 }
 
-html[data-theme='catppuccin-mocha'] .header > div > a {
-  background-position: center top 25px;
+html[data-theme='catppuccin-mocha'] .header > div > div > .logo {
+  background-position: center top;
 }
 
 html[data-theme='catppuccin-mocha'] h2 {
@@ -64,4 +69,3 @@ html[data-theme='catppuccin-mocha'] h3 {
 html[data-theme='catppuccin-mocha'] main {
   background-color: var(--base);
 }
-

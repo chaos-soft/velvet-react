@@ -37,12 +37,17 @@ html[data-theme='nord'] .footer {
   border-top: 5px solid var(--night4);
 }
 
+html[data-theme='nord'] .footer > div {
+  padding-bottom: calc(var(--spacing) * 10);
+  padding-top: calc(var(--spacing) * 10);
+}
+
 html[data-theme='nord'] .header {
   border-bottom: 5px solid var(--night4);
 }
 
-html[data-theme='nord'] .header > div > a {
-  background-position: left top 25px;
+html[data-theme='nord'] .header > div > div > .logo {
+  background-position: left top;
 }
 
 html[data-theme='nord'] h2 {
@@ -56,4 +61,3 @@ html[data-theme='nord'] h3 {
 html[data-theme='nord'] main {
   background-color: var(--night0);
 }
-

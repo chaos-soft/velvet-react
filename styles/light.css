@@ -1,5 +1,6 @@
 html[data-theme='light'] .album,
-html[data-theme='light'] .rutube {
+html[data-theme='light'] .rutube,
+html[data-theme='light'] .youtube {
   padding-bottom: 0;
 }
 
@@ -34,11 +35,14 @@ html[data-theme='light'] .footer {
 }
 
 html[data-theme='light'] .footer > div {
-  padding-bottom: 20px;
-  padding-top: 20px;
+  padding-bottom: calc(var(--spacing) * 6);
+  padding-top: calc(var(--spacing) * 6);
 }
 
 html[data-theme='light'] .header {
   border-bottom: 1px solid var(--storm1);
 }
 
+html[data-theme='light'] .header > div > div > .logo {
+  background-position: right top;
+}

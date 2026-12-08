@@ -1,11 +1,13 @@
-function toggleFullscreen (element) {
+"use strict";
+
+function toggleFullscreen(element) {
   if (!document.fullscreenElement) {
-    element.requestFullscreen()
+    element.requestFullscreen();
   } else {
     if (document.exitFullscreen) {
-      document.exitFullscreen()
+      document.exitFullscreen();
     }
   }
 }
 
-export { toggleFullscreen }
+export { toggleFullscreen };
